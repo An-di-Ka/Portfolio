@@ -1,0 +1,43 @@
+.kalimat-proyek {
+  margin-bottom: 1em;
+}
+.wadah-proyek {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3em 1.5em;
+}
+.proyek {
+  img {
+    border-radius: 15px;
+    margin-bottom: 0.75em;
+    border: 1px solid #555;
+  }
+  p {
+    font-size: 0.8em;
+    margin-block: 0.75em;
+    max-width: 50ch;
+    font-weight: 300;
+  }
+}
+.teknologi-proyek {
+  a {
+    span {
+      display: inline-block;
+      width: 15px;
+      aspect-ratio: 1;
+      border-radius: 100%;
+      margin-bottom: -2px;
+      &.html {
+        background-color: orangered;
+      }
+      &.css {
+        background-color: rebeccapurple;
+      }
+      &.js {
+        background-color: yellow;
+      }
+    }
+
+    margin-right: 10px;
+  }
+}

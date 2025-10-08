@@ -1,0 +1,60 @@
+.profil {
+  display: flex;
+  flex-direction: column;
+}
+
+.gambar-profil {
+  align-self: center;
+  width: 230px;
+  aspect-ratio: 1;
+  aspect-ratio: 1;
+  border-radius: 100%;
+  border: 1px solid #555;
+  object-fit: cover;
+}
+.nama-profil {
+  margin-top: 0.5em;
+  font-weight: 600;
+  text-align: center;
+}
+.keahlian-profil {
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 2em;
+}
+.gambar-profil,
+.nama-profil,
+.keahlian-profil {
+  transition: 0.2s;
+}
+
+.wadah-sosial-media {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.25em;
+}
+.sosial-media {
+  list-style: none;
+  color: var(--warnaP);
+  a {
+    svg {
+      margin-right: 0.15em;
+    }
+  }
+
+  transition: 0.2s;
+  &:hover {
+    color: white;
+  }
+}
+
+.copyright {
+  position: absolute;
+  bottom: 1rem;
+  color: #999;
+  font-weight: 200;
+  font-size: 0.75rem;
+  border-top: 1px solid #555;
+  padding-top: 5px;
+}
